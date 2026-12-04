@@ -2,7 +2,7 @@
 
 使用 Unity 为《智斗模拟器》（Wits Battle Simulator）制作人物、玩法、物品和界面模组。SDK 提供人物制作器、新建模组向导和打包工具，帮助你把作者工程中的内容制作为玩家可以安装的模组。
 
-> SDK / 模组 API `2.1.0` 已提供[预发布下载](https://github.com/MrAIMStein/WBS-MOD-SDK-PUBLIC/releases/tag/v2.1.0)，包含完整 SDK、配套五示例作者工程和跳跃增强模组成品。使用 Unity `2022.3.62f3`，目标游戏需支持 Mod API `2.1.0`。正式 Player 的模组加载与补丁清理已验证；正常游戏的跳跃操作矩阵和双 Steam 客户端同步仍待验收，具体范围见发布说明。
+> SDK `2.2.0` 基于游戏 `0.5.2` 的开发资源。使用 Unity `2022.3.62f3` 与 Windows x64，目标游戏需支持 Mod API `2.1.0`。完整 SDK、配套五示例工程及验收范围见 [GitHub Releases](https://github.com/MrAIMStein/WBS-MOD-SDK-PUBLIC/releases)。
 
 ## 从哪里开始
 
